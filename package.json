@@ -1,0 +1,17 @@
+{
+  "name": "apiex-no-code-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Apresentacao APIEX sobre no-code e programacao no cotidiano",
+  "scripts": {
+    "build:html": "marp slides.md --theme theme.css --html --allow-local-files -o dist/apiex-no-code.html",
+    "build:pdf": "marp slides.md --theme theme.css --html --allow-local-files --browser chrome --browser-timeout 120 --pdf -o dist/apiex-no-code.pdf",
+    "build:pptx": "marp slides.md --theme theme.css --html --allow-local-files --browser chrome --browser-timeout 120 --pptx -o dist/apiex-no-code.pptx",
+    "build": "npm run build:html && npm run build:pdf && npm run build:pptx",
+    "watch": "marp slides.md --theme theme.css --html --allow-local-files --watch --preview",
+    "validate": "marp slides.md --theme theme.css --html --allow-local-files -o dist/apiex-no-code.html"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.2.3"
+  }
+}

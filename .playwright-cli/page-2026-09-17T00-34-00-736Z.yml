@@ -1,0 +1,184 @@
+- generic [active] [ref=e1]:
+  - link "Pular para o conteúdo" [ref=e2] [cursor=pointer]:
+    - /url: "#conteudo"
+  - generic [ref=e3]:
+    - complementary "Navegação principal" [ref=e4]:
+      - link "Foco na Semana — início" [ref=e5] [cursor=pointer]:
+        - /url: "#inicio"
+        - generic [aria-hidden] [ref=e6]: F
+        - generic [ref=e7]:
+          - text: Foco
+          - generic [ref=e8]: na Semana
+      - navigation [ref=e9]:
+        - link "Visão geral" [ref=e10] [cursor=pointer]:
+          - /url: "#inicio"
+          - generic [aria-hidden] [ref=e11]: ⌂
+          - text: Visão geral
+        - link "Calendário" [ref=e12] [cursor=pointer]:
+          - /url: "#calendario"
+          - generic [aria-hidden] [ref=e13]: □
+          - text: Calendário
+        - link "Atividades" [ref=e14] [cursor=pointer]:
+          - /url: "#atividades"
+          - generic [aria-hidden] [ref=e15]: ✓
+          - text: Atividades
+      - generic [ref=e16]:
+        - text: Demonstração
+        - paragraph [ref=e17]: Os dados ficam somente neste navegador.
+        - button "Restaurar exemplo" [ref=e18] [cursor=pointer]
+    - main [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - paragraph [ref=e22]: Quarta-feira, 16 de setembro
+          - heading "Olá! Vamos organizar a semana?" [level=1] [ref=e23]
+        - button "Nova atividade" [ref=e24] [cursor=pointer]: ＋ Nova atividade
+      - region "Resumo das atividades" [ref=e25]:
+        - article [ref=e26]:
+          - generic [aria-hidden] [ref=e27]: ◎
+          - generic [ref=e28]:
+            - strong [ref=e29]: "3"
+            - text: Pendentes
+        - article [ref=e30]:
+          - generic [aria-hidden] [ref=e31]: "!"
+          - generic [ref=e32]:
+            - strong [ref=e33]: "1"
+            - text: Urgentes
+        - article [ref=e34]:
+          - generic [aria-hidden] [ref=e35]: ✓
+          - generic [ref=e36]:
+            - strong [ref=e37]: "1"
+            - text: Concluídas
+      - generic [ref=e38]:
+        - article [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - paragraph [ref=e42]: Planejamento
+              - heading "Setembro de 2026" [level=2] [ref=e43]
+            - generic [ref=e44]:
+              - button "Mês anterior" [ref=e45] [cursor=pointer]: ‹
+              - button "Hoje" [ref=e46] [cursor=pointer]
+              - button "Próximo mês" [ref=e47] [cursor=pointer]: ›
+          - generic [aria-hidden] [ref=e48]:
+            - generic [ref=e49]: DOM
+            - generic [ref=e50]: SEG
+            - generic [ref=e51]: TER
+            - generic [ref=e52]: QUA
+            - generic [ref=e53]: QUI
+            - generic [ref=e54]: SEX
+            - generic [ref=e55]: SÁB
+          - generic "Dias do mês" [ref=e56]:
+            - button "30 de ago" [ref=e57] [cursor=pointer]: "30"
+            - button "31 de ago" [ref=e58] [cursor=pointer]: "31"
+            - button "01 de set" [ref=e59] [cursor=pointer]: "1"
+            - button "02 de set" [ref=e60] [cursor=pointer]: "2"
+            - button "03 de set" [ref=e61] [cursor=pointer]: "3"
+            - button "04 de set" [ref=e62] [cursor=pointer]: "4"
+            - button "05 de set" [ref=e63] [cursor=pointer]: "5"
+            - button "06 de set" [ref=e64] [cursor=pointer]: "6"
+            - button "07 de set" [ref=e65] [cursor=pointer]: "7"
+            - button "08 de set" [ref=e66] [cursor=pointer]: "8"
+            - button "09 de set" [ref=e67] [cursor=pointer]: "9"
+            - button "10 de set" [ref=e68] [cursor=pointer]: "10"
+            - button "11 de set" [ref=e69] [cursor=pointer]: "11"
+            - button "12 de set" [ref=e70] [cursor=pointer]: "12"
+            - button "13 de set" [ref=e71] [cursor=pointer]: "13"
+            - button "14 de set" [ref=e72] [cursor=pointer]: "14"
+            - button "15 de set, 1 atividade(s)" [ref=e73] [cursor=pointer]: "15"
+            - button "16 de set" [ref=e76] [cursor=pointer]: "16"
+            - button "17 de set, 1 atividade(s)" [ref=e77] [cursor=pointer]: "17"
+            - button "18 de set" [ref=e80] [cursor=pointer]: "18"
+            - button "19 de set, 1 atividade(s)" [ref=e81] [cursor=pointer]: "19"
+            - button "20 de set" [ref=e84] [cursor=pointer]: "20"
+            - button "21 de set" [ref=e85] [cursor=pointer]: "21"
+            - button "22 de set" [ref=e86] [cursor=pointer]: "22"
+            - button "23 de set, 1 atividade(s)" [ref=e87] [cursor=pointer]: "23"
+            - button "24 de set" [ref=e90] [cursor=pointer]: "24"
+            - button "25 de set" [ref=e91] [cursor=pointer]: "25"
+            - button "26 de set" [ref=e92] [cursor=pointer]: "26"
+            - button "27 de set" [ref=e93] [cursor=pointer]: "27"
+            - button "28 de set" [ref=e94] [cursor=pointer]: "28"
+            - button "29 de set" [ref=e95] [cursor=pointer]: "29"
+            - button "30 de set" [ref=e96] [cursor=pointer]: "30"
+            - button "01 de out" [ref=e97] [cursor=pointer]: "1"
+            - button "02 de out" [ref=e98] [cursor=pointer]: "2"
+            - button "03 de out" [ref=e99] [cursor=pointer]: "3"
+            - button "04 de out" [ref=e100] [cursor=pointer]: "4"
+            - button "05 de out" [ref=e101] [cursor=pointer]: "5"
+            - button "06 de out" [ref=e102] [cursor=pointer]: "6"
+            - button "07 de out" [ref=e103] [cursor=pointer]: "7"
+            - button "08 de out" [ref=e104] [cursor=pointer]: "8"
+            - button "09 de out" [ref=e105] [cursor=pointer]: "9"
+            - button "10 de out" [ref=e106] [cursor=pointer]: "10"
+          - paragraph [ref=e107]: Selecione um dia para filtrar as atividades.
+        - complementary "Progresso da semana" [ref=e108]:
+          - paragraph [ref=e109]: Seu ritmo
+          - heading "Progresso" [level=2] [ref=e110]
+          - img "25 por cento concluído" [ref=e111]:
+            - generic [ref=e112]:
+              - strong [ref=e113]: 25%
+              - text: concluído
+          - paragraph [ref=e114]: Comece por uma tarefa pequena.
+          - generic [ref=e115]:
+            - generic [ref=e116]: Concluídas
+            - generic [ref=e118]: Pendentes
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - paragraph [ref=e123]: Próximos passos
+            - heading "Atividades" [level=2] [ref=e124]
+          - generic "Filtros de atividade" [ref=e125]:
+            - generic [ref=e126]:
+              - generic [ref=e127]: Buscar atividade
+              - searchbox "Buscar atividade" [ref=e128]
+            - combobox "Filtrar por disciplina" [ref=e129] [cursor=pointer]:
+              - option "Todas as disciplinas" [selected]
+              - option "Ciências"
+              - option "História"
+              - option "Matemática"
+              - option "Português"
+            - combobox "Filtrar por status" [ref=e130] [cursor=pointer]:
+              - option "Todos os status" [selected]
+              - option "Pendentes"
+              - option "Concluídas"
+        - generic [ref=e131]:
+          - article [ref=e132]:
+            - checkbox "Marcar Lista de Matemática como concluída" [ref=e133]
+            - generic [ref=e134]:
+              - heading "Lista de Matemática" [level=3] [ref=e135]
+              - generic [ref=e136]:
+                - generic [ref=e137]: Matemática
+                - generic [ref=e138]: Alta
+                - generic [ref=e139]: 17 de set · vence amanhã
+              - paragraph [ref=e140]: Exercícios 12 a 20.
+            - button "Excluir Lista de Matemática" [ref=e141] [cursor=pointer]: ×
+          - article [ref=e142]:
+            - checkbox "Marcar Resumo da Revolução Industrial como concluída" [ref=e143]
+            - generic [ref=e144]:
+              - heading "Resumo da Revolução Industrial" [level=3] [ref=e145]
+              - generic [ref=e146]:
+                - generic [ref=e147]: História
+                - generic [ref=e148]: Média
+                - generic [ref=e149]: 19 de set · vence em 3 dias
+              - paragraph [ref=e150]: Revisar causas e consequências.
+            - button "Excluir Resumo da Revolução Industrial" [ref=e151] [cursor=pointer]: ×
+          - article [ref=e152]:
+            - checkbox "Marcar Experimento sobre densidade como concluída" [ref=e153]
+            - generic [ref=e154]:
+              - heading "Experimento sobre densidade" [level=3] [ref=e155]
+              - generic [ref=e156]:
+                - generic [ref=e157]: Ciências
+                - generic [ref=e158]: Média
+                - generic [ref=e159]: 23 de set · vence em 7 dias
+              - paragraph [ref=e160]: Combinar materiais com o grupo.
+            - button "Excluir Experimento sobre densidade" [ref=e161] [cursor=pointer]: ×
+          - article [ref=e162]:
+            - checkbox "Marcar Leitura do conto como pendente" [checked] [ref=e163]
+            - generic [ref=e164]:
+              - heading "Leitura do conto" [level=3] [ref=e165]
+              - generic [ref=e166]:
+                - generic [ref=e167]: Português
+                - generic [ref=e168]: Baixa
+                - generic [ref=e169]: 15 de set · Concluída
+              - paragraph [ref=e170]: Capítulos 1 a 3.
+            - button "Excluir Leitura do conto" [ref=e171] [cursor=pointer]: ×
+  - status

@@ -1,0 +1,266 @@
+- generic [active] [ref=e1]:
+  - link "Pular para o conteúdo" [ref=e2] [cursor=pointer]:
+    - /url: "#conteudo"
+  - banner [ref=e3]:
+    - link "Copa Integração — início" [ref=e4] [cursor=pointer]:
+      - /url: "#inicio"
+      - generic [aria-hidden] [ref=e5]: CI
+      - generic [ref=e6]:
+        - text: COPA
+        - generic [ref=e7]: INTEGRAÇÃO
+    - navigation "Navegação principal" [ref=e8]:
+      - link "Jogos" [ref=e9] [cursor=pointer]:
+        - /url: "#jogos"
+      - link "Chaveamento" [ref=e10] [cursor=pointer]:
+        - /url: "#chaveamento"
+      - link "Regulamento" [ref=e11] [cursor=pointer]:
+        - /url: "#regulamento"
+    - button "Restaurar demo" [ref=e12] [cursor=pointer]
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - paragraph [ref=e16]: ESPORTE · RESPEITO · COMUNIDADE
+        - heading "A nossa escola entra em campo." [level=1] [ref=e17]: A nossa escolaentra em campo.
+        - paragraph [ref=e18]: Acompanhe horários, placares e o caminho das equipes até a grande final da Copa Integração.
+        - generic [ref=e19]:
+          - link "Ver chaveamento" [ref=e20] [cursor=pointer]:
+            - /url: "#chaveamento"
+            - text: Ver chaveamento →
+          - link "Ler regulamento" [ref=e21] [cursor=pointer]:
+            - /url: "#regulamento"
+        - generic "Resumo do campeonato" [ref=e22]:
+          - generic [ref=e23]:
+            - strong [ref=e24]: "8"
+            - text: equipes
+          - generic [ref=e25]:
+            - strong [ref=e26]: "7"
+            - text: jogos
+          - generic [ref=e27]:
+            - strong [ref=e28]: "1"
+            - text: campeã
+      - generic "Ilustração abstrata de uma bola no campo" [ref=e29]:
+        - generic [ref=e31]: ◆
+        - generic [ref=e33]:
+          - generic [ref=e34]: PRÓXIMO JOGO
+          - generic [ref=e35]: QUA · 15H30
+          - generic [ref=e36]: Quadra principal
+    - region "Aviso importante" [ref=e37]:
+      - generic [aria-hidden] [ref=e38]: i
+      - generic [ref=e39]:
+        - generic [ref=e40]: Atenção, equipes!
+        - generic [ref=e41]: Cheguem 20 minutos antes do jogo para conferência e aquecimento.
+      - generic [ref=e42]: SITE DEMO
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - paragraph [ref=e47]: AGENDA
+          - heading "Próximos jogos" [level=2] [ref=e48]
+        - paragraph [ref=e49]: Todos os horários usam dados fictícios para a demonstração.
+      - generic [ref=e50]:
+        - article [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]: Qua · 15h30
+            - generic [ref=e54]: QUADRA PRINCIPAL
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]: A
+              - text: Aurora
+            - strong [ref=e58]: "2"
+          - generic [ref=e59]:
+            - generic [ref=e60]:
+              - generic [ref=e61]: H
+              - text: Horizonte
+            - strong [ref=e62]: "1"
+        - article [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: Qua · 16h15
+            - generic [ref=e66]: QUADRA PRINCIPAL
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - generic [ref=e69]: V
+              - text: Vértice
+            - strong [ref=e70]: "3"
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e73]: "N"
+              - text: Norte
+            - strong [ref=e74]: "0"
+        - article [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]: Qui · 15h30
+            - generic [ref=e78]: QUADRA PRINCIPAL
+          - generic [ref=e79]:
+            - generic [ref=e80]:
+              - generic [ref=e81]: I
+              - text: Impulso
+            - strong [ref=e82]: —
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - generic [ref=e85]: P
+              - text: Pioneiros
+            - strong [ref=e86]: —
+        - article [ref=e87]:
+          - generic [ref=e88]:
+            - generic [ref=e89]: Qui · 16h15
+            - generic [ref=e90]: QUADRA PRINCIPAL
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e93]: G
+              - text: Guardiões
+            - strong [ref=e94]: —
+          - generic [ref=e95]:
+            - generic [ref=e96]:
+              - generic [ref=e97]: C
+              - text: Conexão
+            - strong [ref=e98]: —
+        - article [ref=e99]:
+          - generic [ref=e100]:
+            - generic [ref=e101]: Sex · 15h30
+            - generic [ref=e102]: QUADRA PRINCIPAL
+          - generic [ref=e103]:
+            - generic [ref=e104]:
+              - generic [ref=e105]: A
+              - text: Aurora
+            - strong [ref=e106]: —
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: V
+              - text: Vértice
+            - strong [ref=e110]: —
+        - article [ref=e111]:
+          - generic [ref=e112]:
+            - generic [ref=e113]: Sex · 16h15
+            - generic [ref=e114]: QUADRA PRINCIPAL
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - generic [ref=e117]: "?"
+              - text: A definir
+            - strong [ref=e118]: —
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - generic [ref=e121]: "?"
+              - text: A definir
+            - strong [ref=e122]: —
+    - generic [ref=e123]:
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - paragraph [ref=e126]: MATA-MATA
+          - heading "Caminho até a taça" [level=2] [ref=e127]
+        - paragraph [ref=e128]: Digite os placares e salve cada fase. Os vencedores avançam automaticamente.
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]: Quartas de final
+          - article "Aurora contra Horizonte" [ref=e133]:
+            - generic [ref=e134]:
+              - generic [ref=e135]: A
+              - generic [ref=e136]: Aurora
+              - spinbutton "Placar de Aurora" [ref=e137]: "2"
+            - generic [ref=e138]:
+              - generic [ref=e139]: H
+              - generic [ref=e140]: Horizonte
+              - spinbutton "Placar de Horizonte" [ref=e141]: "1"
+            - generic [ref=e142]: Qua · 15h30
+          - article "Vértice contra Norte" [ref=e143]:
+            - generic [ref=e144]:
+              - generic [ref=e145]: V
+              - generic [ref=e146]: Vértice
+              - spinbutton "Placar de Vértice" [ref=e147]: "3"
+            - generic [ref=e148]:
+              - generic [ref=e149]: "N"
+              - generic [ref=e150]: Norte
+              - spinbutton "Placar de Norte" [ref=e151]: "0"
+            - generic [ref=e152]: Qua · 16h15
+          - article "Impulso contra Pioneiros" [ref=e153]:
+            - generic [ref=e154]:
+              - generic [ref=e155]: I
+              - generic [ref=e156]: Impulso
+              - spinbutton "Placar de Impulso" [ref=e157]
+            - generic [ref=e158]:
+              - generic [ref=e159]: P
+              - generic [ref=e160]: Pioneiros
+              - spinbutton "Placar de Pioneiros" [ref=e161]
+            - generic [ref=e162]: Qui · 15h30
+          - article "Guardiões contra Conexão" [ref=e163]:
+            - generic [ref=e164]:
+              - generic [ref=e165]: G
+              - generic [ref=e166]: Guardiões
+              - spinbutton "Placar de Guardiões" [ref=e167]
+            - generic [ref=e168]:
+              - generic [ref=e169]: C
+              - generic [ref=e170]: Conexão
+              - spinbutton "Placar de Conexão" [ref=e171]
+            - generic [ref=e172]: Qui · 16h15
+        - generic [aria-hidden] [ref=e173]: ›
+        - generic [ref=e174]:
+          - generic [ref=e175]: Semifinais
+          - article "Aurora contra Vértice" [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e178]: A
+              - generic [ref=e179]: Aurora
+              - spinbutton "Placar de Aurora" [disabled] [ref=e180]
+            - generic [ref=e181]:
+              - generic [ref=e182]: V
+              - generic [ref=e183]: Vértice
+              - spinbutton "Placar de Vértice" [disabled] [ref=e184]
+            - generic [ref=e185]: Sex · 15h30
+          - article "A definir contra A definir" [ref=e186]:
+            - generic [ref=e187]:
+              - generic [ref=e188]: "?"
+              - generic [ref=e189]: A definir
+              - spinbutton "Placar de A definir" [disabled] [ref=e190]
+            - generic [ref=e191]:
+              - generic [ref=e192]: "?"
+              - generic [ref=e193]: A definir
+              - spinbutton "Placar de A definir" [disabled] [ref=e194]
+            - generic [ref=e195]: Sex · 16h15
+        - generic [aria-hidden] [ref=e196]: ›
+        - generic [ref=e197]:
+          - generic [ref=e198]: Grande final
+          - article "A definir contra A definir" [ref=e199]:
+            - generic [ref=e200]:
+              - generic [ref=e201]: "?"
+              - generic [ref=e202]: A definir
+              - spinbutton "Placar de A definir" [disabled] [ref=e203]
+            - generic [ref=e204]:
+              - generic [ref=e205]: "?"
+              - generic [ref=e206]: A definir
+              - spinbutton "Placar de A definir" [disabled] [ref=e207]
+            - generic [ref=e208]: Sáb · 10h00
+      - generic [ref=e209]:
+        - paragraph [ref=e210]: Preencha os placares das quartas de final. Em caso de empate, informe o resultado após os pênaltis.
+        - button "Salvar quartas de final" [ref=e211] [cursor=pointer]
+    - generic [ref=e212]:
+      - generic [ref=e213]:
+        - generic [ref=e214]:
+          - paragraph [ref=e215]: JOGO LIMPO
+          - heading "Regulamento resumido" [level=2] [ref=e216]
+        - paragraph [ref=e217]: Um exemplo de como reunir informações importantes em um só lugar.
+      - generic [ref=e218]:
+        - article [ref=e219]:
+          - generic [ref=e220]: "01"
+          - generic [ref=e221]:
+            - heading "Partidas" [level=3] [ref=e222]
+            - paragraph [ref=e223]: Dois tempos de 15 minutos, com intervalo de 5 minutos.
+        - article [ref=e224]:
+          - generic [ref=e225]: "02"
+          - generic [ref=e226]:
+            - heading "Empates" [level=3] [ref=e227]
+            - paragraph [ref=e228]: No mata-mata, o vencedor é definido em três cobranças de pênalti.
+        - article [ref=e229]:
+          - generic [ref=e230]: "03"
+          - generic [ref=e231]:
+            - heading "Uniformes" [level=3] [ref=e232]
+            - paragraph [ref=e233]: Cada equipe deve usar coletes ou camisas de cores diferentes.
+        - article [ref=e234]:
+          - generic [ref=e235]: "04"
+          - generic [ref=e236]:
+            - heading "Respeito" [level=3] [ref=e237]
+            - paragraph [ref=e238]: Fair play com adversários, arbitragem, torcida e organização.
+  - contentinfo [ref=e239]:
+    - generic [ref=e240]:
+      - generic [ref=e241]: CI
+      - generic [ref=e242]:
+        - text: COPA
+        - generic [ref=e243]: INTEGRAÇÃO
+    - paragraph [ref=e244]: Protótipo educacional APIEX · dados armazenados apenas neste navegador
+  - status

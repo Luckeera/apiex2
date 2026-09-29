@@ -1,0 +1,13 @@
+PRÉVIA DO PROJETO
+
+Título: Programação para o dia a dia com no-code
+
+A apresentação terá como tema o uso de ferramentas no-code e de inteligência artificial para ajudar na criação de soluções digitais para problemas do cotidiano. O objetivo é mostrar aos alunos que programar não começa apenas pela escrita de códigos, mas também pela identificação de um problema, pela organização das informações, pela criação de regras e pelo teste de uma solução.
+
+Durante a apresentação, serão explicados de forma simples os conceitos de no-code e low-code, destacando como essas ferramentas podem facilitar o primeiro contato dos estudantes com a criação de sites, aplicativos e outros projetos digitais. Também serão abordados o pensamento computacional, a elaboração de comandos claros para a inteligência artificial e os cuidados necessários com privacidade, autoria e verificação das informações.
+
+Como sugestões de atividades, serão apresentadas algumas ideias que poderão ser desenvolvidas pelos próprios alunos. Entre elas estão a criação de um mural para organizar tarefas e prazos escolares, um mapa mental visual para auxiliar nos estudos e uma página para divulgar e organizar campeonatos, gincanas ou outros eventos da escola.
+
+Essas ideias não serão apresentadas como projetos prontos, mas como exemplos de possibilidades. Os alunos serão incentivados a escolher um problema real de sua rotina, definir quem seria beneficiado, pensar nas funções principais da solução e planejar como ela poderia ser testada.
+
+A proposta busca incentivar a criatividade, a autonomia e o uso responsável da tecnologia, mostrando que as ferramentas no-code podem aproximar os estudantes do processo de criação digital, mesmo que ainda não tenham experiência com linguagens de programação.
