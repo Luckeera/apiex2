@@ -1,0 +1,19 @@
+A proposta que fizemos para os alunos foi: utilizar as ferramentas no-code apresentadas para criar uma solução que resolvesse uma dor real já vivida por eles no cotidiano. Sugerimos que pensassem em cenários como o ambiente escolar, esportes, lazer, entre outros, e aplicassem o conhecimento obtido através da apresentação para transformar suas ideias em protótipos funcionais.
+
+Durante a atividade, os alunos receberam auxílio dos integrantes da equipe para estruturarem suas ideias, esclarecendo dúvidas e recebendo direcionamentos práticos ao longo de todo o processo.
+
+Dentre as soluções criadas, as que selecionamos foram:
+
+1. Mural de Estudos ("Foco na Semana"):
+   - Dor real: Prazos de tarefas, trabalhos e provas perdidos em conversas de grupos de mensagens, resultando em esquecimentos e desorganização.
+   - Solução criada pelos alunos: Uma aplicação web responsiva voltada à centralização da rotina acadêmica. Permite cadastrar tarefas informando título, disciplina, data de entrega e nível de prioridade. Conta com filtros dinâmicos por matéria e status, visualização em calendário mensal e uma regra lógica automática que destaca em cor de alerta (coral) atividades que vencem nas próximas 48 horas. Os dados permanecem salvos no próprio navegador (localStorage), dispensando cadastros complexos e preservando a privacidade dos estudantes.
+
+2. Copa da Escola ("Copa Integração"):
+   - Dor real: Falta de transparência e desorganização em torneios interclasses escolares, com chaveamentos em papel sujeitos a rasuras, indefinição de horários e dúvidas sobre a classificação das equipes.
+   - Solução criada pelos alunos: Uma landing page esportiva dinâmica com avisos, regulamento oficial e tabela de chaveamento eliminatório interativo (quartas de final, semifinais e final). Ao registrar os placares dos jogos, o sistema valida as regras da competição, impede empates por se tratar de partidas eliminatórias e avança automaticamente as equipes vencedoras para as fases seguintes até consagrar o time campeão.
+
+3. Mapa Mental Visual de Revisão:
+   - Dor real: Dificuldade em estruturar e memorizar conteúdos densos e multidisciplinares antes de avaliações.
+   - Solução criada pelos alunos: Um mapa mental visual de apoio aos estudos (focado no tema Revolução Industrial), organizando causas, invenções e impactos sociais, complementado por ilustrações conceituais geradas por inteligência artificial a partir de prompts descritivos bem calibrados, servindo como material didático colaborativo para a turma.
+
+Após o desenvolvimento das soluções, selecionamos esses projetos de destaque e realizamos uma análise conjunta detalhada. Avaliamos diversos critérios, verificando se o design da interface e as funcionalidades entregues atendiam com fidelidade aos requisitos e objetivos estabelecidos inicialmente pelos próprios alunos. Esse processo evidenciou, na prática, a importância crucial de um bom planejamento prévio, definindo claramente problema, dados e regras lógicas, para que o uso de ferramentas no-code e inteligência artificial resulte em soluções verdadeiramente eficazes, consistentes e bem estruturadas.
